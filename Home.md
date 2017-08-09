@@ -4,8 +4,8 @@ Great Poland mod introduces new premade empire, The Great Poland.
 
 - empire type: despotic empire
 - ethics:
- - fanatic authoritarianism
- - xenophobia
+  - fanatic authoritarianism
+  - xenophobia
 
 Planned features:
 - custom leader
